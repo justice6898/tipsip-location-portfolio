@@ -1,0 +1,443 @@
+{
+  "selectedDays": {
+    "zone": "America/New_York",
+    "days": [
+      {
+        "id": "observed",
+        "label": "Recorded day",
+        "date": "2032-04-08",
+        "availability": "ready",
+        "availabilityReason": null,
+        "coverage": "complete",
+        "coverageReason": null,
+        "syncState": "remote_current",
+        "localOnlyPointCount": 0,
+        "temporalState": "MOVEMENT_HISTORY",
+        "pointCount": 30,
+        "distanceMeters": 966.0006970240815,
+        "movementDurationMs": 460000,
+        "segmentCount": 2,
+        "events": [
+          {
+            "id": "event-1",
+            "kind": "stay",
+            "startAt": "2032-04-08T04:00:00.000Z",
+            "endAt": "2032-04-08T04:06:00.000Z",
+            "durationMs": 360000,
+            "observations": 3,
+            "visitId": "event-1",
+            "clipState": "START_CLIPPED"
+          },
+          {
+            "id": "event-2",
+            "kind": "movement",
+            "startAt": "2032-04-08T04:06:00.000Z",
+            "endAt": "2032-04-08T04:13:40.000Z",
+            "durationMs": 460000,
+            "observations": 24,
+            "distanceMeters": 966.0006970240815,
+            "mode": "walking"
+          },
+          {
+            "id": "event-3",
+            "kind": "gap",
+            "startAt": "2032-04-08T04:13:40.000Z",
+            "endAt": "2032-04-08T04:25:00.000Z",
+            "durationMs": 680000,
+            "observations": 0,
+            "reason": "temporal_gap"
+          },
+          {
+            "id": "event-4",
+            "kind": "stay",
+            "startAt": "2032-04-08T04:25:00.000Z",
+            "endAt": "2032-04-08T04:34:00.000Z",
+            "durationMs": 540000,
+            "observations": 4,
+            "visitId": "event-4",
+            "clipState": "UNCLIPPED"
+          }
+        ]
+      },
+      {
+        "id": "previous",
+        "label": "Before midnight",
+        "date": "2032-04-07",
+        "availability": "ready",
+        "availabilityReason": null,
+        "coverage": "complete",
+        "coverageReason": null,
+        "syncState": "remote_current",
+        "localOnlyPointCount": 0,
+        "temporalState": "CONFIRMED_STAY",
+        "pointCount": 5,
+        "distanceMeters": 0,
+        "movementDurationMs": 0,
+        "segmentCount": 1,
+        "events": [
+          {
+            "id": "event-1",
+            "kind": "stay",
+            "startAt": "2032-04-08T03:48:00.000Z",
+            "endAt": "2032-04-08T04:00:00.000Z",
+            "durationMs": 720000,
+            "observations": 5,
+            "visitId": "event-1",
+            "clipState": "END_CLIPPED"
+          }
+        ]
+      },
+      {
+        "id": "partial",
+        "label": "Incomplete page",
+        "date": "2032-04-08",
+        "availability": "ready",
+        "availabilityReason": null,
+        "coverage": "partial",
+        "coverageReason": "more_pages",
+        "syncState": "remote_current",
+        "localOnlyPointCount": 0,
+        "temporalState": "CONFIRMED_STAY",
+        "pointCount": 2,
+        "distanceMeters": 0,
+        "movementDurationMs": 0,
+        "segmentCount": 1,
+        "events": [
+          {
+            "id": "event-1",
+            "kind": "stay",
+            "startAt": "2032-04-08T04:00:00.000Z",
+            "endAt": "2032-04-08T04:05:00.000Z",
+            "durationMs": 300000,
+            "observations": 2,
+            "visitId": "event-1",
+            "clipState": "START_CLIPPED"
+          }
+        ]
+      },
+      {
+        "id": "pending",
+        "label": "Pending local evidence",
+        "date": "2032-04-08",
+        "availability": "ready",
+        "availabilityReason": null,
+        "coverage": "unavailable",
+        "coverageReason": null,
+        "syncState": "remote_unavailable_local_available",
+        "localOnlyPointCount": 4,
+        "temporalState": "CONFIRMED_STAY",
+        "pointCount": 4,
+        "distanceMeters": 0,
+        "movementDurationMs": 0,
+        "segmentCount": 1,
+        "events": [
+          {
+            "id": "event-4",
+            "kind": "stay",
+            "startAt": "2032-04-08T04:25:00.000Z",
+            "endAt": "2032-04-08T04:34:00.000Z",
+            "durationMs": 540000,
+            "observations": 4,
+            "visitId": "event-4",
+            "clipState": "UNCLIPPED"
+          }
+        ]
+      },
+      {
+        "id": "unknown",
+        "label": "Unknown coverage",
+        "date": "2032-04-08",
+        "availability": "empty",
+        "availabilityReason": null,
+        "coverage": "partial",
+        "coverageReason": "unknown",
+        "syncState": "remote_empty",
+        "localOnlyPointCount": 0,
+        "temporalState": "NO_EVIDENCE",
+        "pointCount": 0,
+        "distanceMeters": 0,
+        "movementDurationMs": 0,
+        "segmentCount": 0,
+        "events": []
+      },
+      {
+        "id": "empty",
+        "label": "Empty day",
+        "date": "2032-04-08",
+        "availability": "empty",
+        "availabilityReason": null,
+        "coverage": "complete",
+        "coverageReason": null,
+        "syncState": "remote_empty",
+        "localOnlyPointCount": 0,
+        "temporalState": "NO_EVIDENCE",
+        "pointCount": 0,
+        "distanceMeters": 0,
+        "movementDurationMs": 0,
+        "segmentCount": 0,
+        "events": []
+      },
+      {
+        "id": "unavailable",
+        "label": "Failed history read",
+        "date": "2032-04-08",
+        "availability": "unavailable",
+        "availabilityReason": "backend_unavailable",
+        "coverage": "unavailable",
+        "coverageReason": null,
+        "syncState": "unavailable",
+        "localOnlyPointCount": 0,
+        "temporalState": "TEMPORARILY_UNAVAILABLE",
+        "pointCount": 0,
+        "distanceMeters": 0,
+        "movementDurationMs": 0,
+        "segmentCount": 0,
+        "events": []
+      },
+      {
+        "id": "denied",
+        "label": "Access denied",
+        "date": "2032-04-08",
+        "availability": "denied",
+        "availabilityReason": "revoked",
+        "coverage": "invalidated",
+        "coverageReason": null,
+        "syncState": "unavailable",
+        "localOnlyPointCount": 0,
+        "temporalState": "NO_EVIDENCE",
+        "pointCount": 0,
+        "distanceMeters": 0,
+        "movementDurationMs": 0,
+        "segmentCount": 0,
+        "events": []
+      }
+    ],
+    "sharing": {
+      "states": [
+        {
+          "id": "loading",
+          "label": "Awaiting group read",
+          "status": "loading",
+          "visibleMembers": [],
+          "privateEligible": true,
+          "publicationEligible": true
+        },
+        {
+          "id": "shared",
+          "label": "Member visible",
+          "status": "ready",
+          "visibleMembers": [
+            "Finch"
+          ],
+          "privateEligible": true,
+          "publicationEligible": true
+        },
+        {
+          "id": "scope-change",
+          "label": "Membership withdrawn",
+          "status": "idle",
+          "visibleMembers": [],
+          "privateEligible": true,
+          "publicationEligible": true
+        },
+        {
+          "id": "revoked",
+          "label": "Late group reply",
+          "status": "ready",
+          "visibleMembers": [],
+          "privateEligible": true,
+          "publicationEligible": true
+        },
+        {
+          "id": "unavailable",
+          "label": "Group read unavailable",
+          "status": "unavailable",
+          "visibleMembers": [],
+          "privateEligible": true,
+          "publicationEligible": true
+        },
+        {
+          "id": "sharing-off",
+          "label": "Group publication off",
+          "status": "unavailable",
+          "visibleMembers": [],
+          "privateEligible": true,
+          "publicationEligible": false
+        }
+      ],
+      "ownerHistoryStable": true
+    }
+  },
+  "planner": {
+    "request": "Choose a fair café for driving between Invented Apricot Hall and Invented Plum Hall.",
+    "scenarios": [
+      {
+        "id": "success",
+        "label": "Two reachable places",
+        "status": "SUCCESS",
+        "explanation": "Invented Hazel Cafe ranks 1 by the returned fairness order. Its longest available origin route is 120 synthetic seconds.",
+        "candidates": [
+          {
+            "id": "invented-evidence:1",
+            "rank": 1,
+            "label": "Invented Hazel Cafe",
+            "maximumSeconds": 120,
+            "differenceSeconds": 30,
+            "travelTimes": [
+              {
+                "origin": "Invented Apricot Hall",
+                "seconds": 90,
+                "reachable": true
+              },
+              {
+                "origin": "Invented Plum Hall",
+                "seconds": 120,
+                "reachable": true
+              }
+            ]
+          },
+          {
+            "id": "invented-evidence:2",
+            "rank": 2,
+            "label": "Invented Fern Cafe",
+            "maximumSeconds": 135,
+            "differenceSeconds": 30,
+            "travelTimes": [
+              {
+                "origin": "Invented Apricot Hall",
+                "seconds": 135,
+                "reachable": true
+              },
+              {
+                "origin": "Invented Plum Hall",
+                "seconds": 105,
+                "reachable": true
+              }
+            ]
+          }
+        ],
+        "providers": [
+          "NAVER",
+          "Google Maps"
+        ],
+        "placeCalls": 3,
+        "matrixCalls": 1,
+        "executorCalls": 1
+      },
+      {
+        "id": "partial",
+        "label": "One missing route",
+        "status": "SUCCESS",
+        "explanation": "Invented Hazel Cafe ranks 1 by the returned fairness order. Its longest available origin route is 120 synthetic seconds.",
+        "candidates": [
+          {
+            "id": "invented-evidence:1",
+            "rank": 1,
+            "label": "Invented Hazel Cafe",
+            "maximumSeconds": 120,
+            "differenceSeconds": 30,
+            "travelTimes": [
+              {
+                "origin": "Invented Apricot Hall",
+                "seconds": 90,
+                "reachable": true
+              },
+              {
+                "origin": "Invented Plum Hall",
+                "seconds": 120,
+                "reachable": true
+              }
+            ]
+          },
+          {
+            "id": "invented-evidence:2",
+            "rank": 2,
+            "label": "Invented Fern Cafe",
+            "maximumSeconds": 135,
+            "differenceSeconds": 0,
+            "travelTimes": [
+              {
+                "origin": "Invented Apricot Hall",
+                "seconds": 135,
+                "reachable": true
+              },
+              {
+                "origin": "Invented Plum Hall",
+                "seconds": null,
+                "reachable": false
+              }
+            ]
+          }
+        ],
+        "providers": [
+          "NAVER",
+          "Google Maps"
+        ],
+        "placeCalls": 3,
+        "matrixCalls": 1,
+        "executorCalls": 1
+      },
+      {
+        "id": "missing",
+        "label": "Place not found",
+        "status": "PLACE_RESOLUTION_REQUIRED",
+        "explanation": "",
+        "candidates": [],
+        "providers": [
+          "NAVER"
+        ],
+        "placeCalls": 2,
+        "matrixCalls": 0,
+        "executorCalls": 1
+      },
+      {
+        "id": "unavailable",
+        "label": "Place service unavailable",
+        "status": "PLACE_RESOLUTION_REQUIRED",
+        "explanation": "",
+        "candidates": [],
+        "providers": [],
+        "placeCalls": 2,
+        "matrixCalls": 0,
+        "executorCalls": 1
+      },
+      {
+        "id": "denied",
+        "label": "Access revoked",
+        "status": "NOT_AUTHORIZED",
+        "explanation": "",
+        "candidates": [],
+        "providers": [],
+        "placeCalls": 0,
+        "matrixCalls": 0,
+        "executorCalls": 0
+      },
+      {
+        "id": "cancelled",
+        "label": "Cancelled request",
+        "status": "TOOL_UNAVAILABLE",
+        "explanation": "",
+        "candidates": [],
+        "providers": [],
+        "placeCalls": 0,
+        "matrixCalls": 0,
+        "executorCalls": 1
+      }
+    ],
+    "stream": {
+      "status": "completed",
+      "events": 3,
+      "cardReceived": true
+    }
+  },
+  "traffic": {
+    "links": 1,
+    "quality": "high",
+    "ambiguous": "ambiguous",
+    "eligible": "slow",
+    "datasetType": "synthetic",
+    "stale": "stale",
+    "missing": "unavailable",
+    "unknown": "unknown"
+  }
+}

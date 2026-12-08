@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+*.db
+*.sqlite*
+*.zip
+*.log
+.DS_Store
+__pycache__/
+/.offline-sandbox/*/*
+!/.offline-sandbox/home/.keep
+!/.offline-sandbox/tmp/.keep
+!/.offline-sandbox/cache/.keep
