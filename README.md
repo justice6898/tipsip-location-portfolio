@@ -1,6 +1,6 @@
 # TipSip Location
 
-A location journal needs to recover when an upload succeeds but its reply disappears. It also needs to distinguish a long stay from a night with no observations, and stop sharing a result when someone loses access. These cases come from a mobile location-sharing project.
+A location journal needs to recover when an upload succeeds but its reply disappears. It also needs to distinguish a long stay from a night with no observations, and stop sharing a result when someone loses access. These cases come from a mobile location-sharing project. TipSip Location is a separate engineering project from ELUVI’s upcoming drink-tracking and group-scheduling app, tipSip.
 
 | Engineering result | Inspect or run |
 |---|---|
